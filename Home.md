@@ -1,11 +1,11 @@
 Welcome to the Quotage wiki!
 
-## Quotage - Quotaion From an Image
+## Quotage - Quotation From an Image
 ### Using Machine Learning and Flutter
 
 **Quotage** is a Mobile Application built using Flutter.io and uses Machine Learning to analyze the image submitted to it and get Quotations related to the image. Users have ability to select from 500+ categories and the application will supply the quotes with 80% match rate with the image. 
 
->** Get it on Google Play Store**
+** Get it on Google Play Store**
 
 Developed by Prashul Shrestha - an Independent Project in learning Flutter
 
